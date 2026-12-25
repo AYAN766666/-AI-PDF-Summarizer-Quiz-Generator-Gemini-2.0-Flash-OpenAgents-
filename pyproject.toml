@@ -9,6 +9,6 @@ dependencies = [
     "openai-agents>=0.6.1",
     "pydantic>=2.12.4",
     "pypdf2>=3.0.1",
-    "python-dotenv>=1.2.1",
+    "python-dotenv>=1.2.2",
     "streamlit>=1.51.0",
 ]
